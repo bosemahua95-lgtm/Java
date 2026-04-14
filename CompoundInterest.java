@@ -5,7 +5,7 @@ public class CompoundInterest
     {
         Scanner in = new Scanner(System.in);
         int p,r,t;
-        double CI, a, e;
+        double CI, a;
         System.out.println("\t  \"Calculate Compound Interest\" ");
         System.out.println("Enter the Principal Amount");
         p = in.nextInt();
