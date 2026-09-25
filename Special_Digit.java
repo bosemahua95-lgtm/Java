@@ -10,10 +10,10 @@ public class Special_Digit
         num = in.nextInt();
         
         d= Math.abs(num);
-        if (num >= 10 && num<=99) {
+        if (d >= 10 && d<=99) {
             //To extract the digits
-            tens = num / 10;
-            ones = num % 10;
+            tens = d / 10;
+            ones = d % 10;
 
             //Calculation of the digits
             sum = tens + ones;
@@ -21,7 +21,7 @@ public class Special_Digit
             totdigit = sum+prod;
 
             //Checking
-            String ans = (totdigit == num)?"Special Digit":"Not a Special Digit";
+            String ans = (totdigit == d)?"Special Digit":"Not a Special Digit";
             System.out.println(ans);
         }
         else{
