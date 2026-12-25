@@ -4,7 +4,7 @@ public class Electronics {
         Scanner in = new Scanner(System.in);
         String name;
         int amt=0, ch;
-        double tax=0.0, dis=0.0, netamt=0.0, totamt=0.0;
+        double tax=0.0, dis=0.0, netamt=0.0, totamt=0.0,d=0.0;
 
         System.out.print("Enter the name of the Customer\t");
         name=in.nextLine();
@@ -25,6 +25,7 @@ public class Electronics {
             if(amt>60000)
                 dis = amt*12.0/100.0;
 
+            
             totamt = amt-dis;
             tax = totamt*12.5/100.0;
             netamt = tax +totamt;
